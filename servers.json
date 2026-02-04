@@ -1,0 +1,28 @@
+[
+  {
+    "online": "1300",
+    "maxonline": "1300",
+    "color": "878787",
+    "x2": "true",
+    "key": "1424",
+    "name": "ORIGEM ROLEPLAY | SERVIDOR 2",
+    "firstname": "ORIGEM ROLEPLAY | SERVIDOR 2",
+    "secondname": "",
+    "url": "190.102.40.7",
+    "ip": "190.102.40.7",
+    "port": "7808"
+  },
+  {
+    "online": "1300",
+    "maxonline": "1300",
+    "color": "878787",
+    "x2": "true",
+    "key": "1424",
+    "name": "ORIGEM ROLEPLAY | SERVIDOR 1",
+    "firstname": "ORIGEM ROLEPLAY | SERVIDOR 1",
+    "secondname": "",
+    "url": "190.102.40.7",
+    "ip": "190.102.40.7",
+    "port": "7801"
+  }
+]
